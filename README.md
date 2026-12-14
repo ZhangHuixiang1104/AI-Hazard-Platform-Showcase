@@ -30,6 +30,10 @@ Java 17 · Spring Boot · Vue 3 · TypeScript · MySQL · Redis · MQTT · 对�
 
 ![工单工作台](assets/screenshots/work-orders.png)
 
+**数据大屏 · 真实高德底图、示例项目点位与逐级下钻**
+
+![数据大屏](assets/screenshots/bigscreen.png)
+
 ## 业务闭环
 
 ```mermaid
